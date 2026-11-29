@@ -1,0 +1,405 @@
+[
+  {
+    "url": "https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide",
+    "title": "Sora 2 Prompting Guide",
+    "published": null,
+    "accessed": "2026-11-29",
+    "tool": "Sora 2",
+    "sampling": "First worked examples in the guide: the short-prompt example, the strong camera/framing block, and the strong action-beat example.",
+    "prompt_count": null,
+    "prompts": [
+      "In a 90s documentary-style interview, an old Swedish man sits in a study and says, \"I still remember when I was young.\"",
+      "Actor takes four steps to the window, pauses, and pulls the curtain in the final second.",
+      "Camera shot: wide shot, low angle\nDepth of field: shallow (sharp on subject, blurred background)\nLighting + palette: warm backlight with soft rim"
+    ],
+    "use_case": "Dialogue interview clip; cinematic train-platform scene; general shot direction",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide",
+    "title": "Gen-4 Video Prompting Guide",
+    "published": null,
+    "accessed": "2026-11-29",
+    "tool": "Runway Gen-4",
+    "sampling": "All 5 example prompts in the guide's Examples table.",
+    "prompt_count": null,
+    "prompts": [
+      "a handheld camera tracks the mechanical bull as it runs across the desert. the movement disturbs dust that trails behind the mechanical creature. cinematic live-action.",
+      "the woman inspects her reflection in the mirror. the surface of the mirror bubbles with large, organically-shaped translucent bubbles in varying sizes. locked camera",
+      "the pile of rocks transforms into a humanoid made out of rugged volcanic rocks. the rock humanoid walks around the scene.",
+      "the handheld camera tracks the mouse as it scurries away.",
+      "The Brooklyn bridge gets on fire and collapses"
+    ],
+    "use_case": "Image-to-video: subject/scene motion with locked or tracking camera",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1",
+    "title": "Ultimate prompting guide for Veo 3.1",
+    "published": "2025-10-16",
+    "accessed": "2026-11-29",
+    "tool": "Veo 3.1",
+    "sampling": "The 2 example prompts printed in the guide's formula and cinematography sections.",
+    "prompt_count": null,
+    "prompts": [
+      "Medium shot, a tired corporate worker, rubbing his temples in exhaustion, in front of a bulky 1980s computer in a cluttered office late at night. The scene is lit by the harsh fluorescent overhead lights and the green glow of the monochrome monitor. Retro aesthetic, shot as if on 1980s color film, slightly grainy.",
+      "Crane shot starting low on a lone hiker and ascending high above, revealing they are standing on the edge of a colossal, mist-filled canyon at sunrise, epic fantasy style, awe-inspiring, soft morning light."
+    ],
+    "use_case": "Cinematic scene direction; camera-movement vocabulary",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/video/video-gen-prompt-guide",
+    "title": "Video generation prompt guide",
+    "published": "2026-03-30",
+    "accessed": "2026-11-29",
+    "tool": "Veo / Gemini Omni Flash",
+    "sampling": "The first 3 full example prompts in the guide (subject, action, scene sections). Date 2026-03-30 is the guide's update date as stated by a secondary source citing the guide.",
+    "prompt_count": null,
+    "prompts": [
+      "A hyper-realistic, cinematic portrait of a wise, androgynous shaman of indeterminate age. Their weathered skin is etched with intricate, bioluminescent circuit-like tattoos that pulse with a soft, cyan light. They are draped in ceremonial robes woven from dark moss and shimmering, metallic fiber-optic threads. In one hand, they hold a gnarled wooden staff entwined with glowing energy conduits and topped with a floating, crystalline artifact. Perched on their shoulder is a small, mechanical owl with holographic wings and camera-lens eyes that blink with a soft, red light. Their expression is serene and ancient, eyes holding a deep, knowing look",
+      "A gloved hand carefully slices open the spine of an ancient, leather-bound book with a scalpel. The hand then delicately extracts a tiny, metallic data chip hidden within the binding. The character's eyes, previously focused and calm, widen in a flash of alarm as a floorboard creaks off-screen. They quickly palm the chip, their head snapping up to scan the dimly lit room, their body tense and listening for any other sound",
+      "The scene is a rain-slicked, crumbling street in a forgotten city, shrouded in perpetual twilight. Giant, bioluminescent mushrooms have sprouted from the cracked asphalt, casting an eerie, pulsating green and purple glow onto the decaying facades of skeletal skyscrapers. A gentle, constant rain creates shimmering reflections in the puddles below, and the only sounds are the soft patter of rain and a low, otherworldly hum from the glowing fungi"
+    ],
+    "use_case": "Multi-subject portrait; sequenced action beats; immersive world-building",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://kling.ai/blog/kling-ai-camera-control-video-guide",
+    "title": "Kling AI Camera Control Guide: Master Pan, Tilt, Push & Pull",
+    "published": "2026-08-13",
+    "accessed": "2026-11-29",
+    "tool": "Kling VIDEO 3.0",
+    "sampling": "First 4 camera prompts in the guide (statue dolly-in table row and the push-in examples).",
+    "prompt_count": null,
+    "prompts": [
+      "A smooth and deliberate 5-second dolly-in tracking shot approaching a classical marble statue of a graceful female figure standing on an elegant stone terrace. The camera starts from a medium-wide distance and slowly moves forward toward the statue with cinematic precision. As the dolly-in progresses, the camera simultaneously performs a subtle pan right and a gentle tilt upward, gradually revealing the statue's intricate details, flowing drapery, serene facial expression, and elegant posture from a lower angle to a more heroic low-angle view. The movement is fluid, professional-grade, steady, and perfectly controlled, showcasing masterful camera work. Highly cinematic, realistic lighting with soft natural daylight, subtle god rays, and gentle atmospheric haze. Photorealistic, 8K detail, masterpiece cinematography.",
+      "Slow push-in toward a woman sitting at a modern desk, soft daylight, realistic motion, stable camera, shallow depth of field.",
+      "Slow push-in shot toward a luxury skincare bottle on a marble table, morning sunlight, soft shadows, realistic reflections, stable camera, 4K cinematic detail.",
+      "Slow push-in toward a young filmmaker holding a camera, focused expression, studio background, natural motion, cinematic lighting."
+    ],
+    "use_case": "Product and character shots; camera push-in / dolly-in control",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://lumalabs.ai/learning-center/articles/minimax-h3-complete-guide",
+    "title": "MiniMax H3 Complete Guide",
+    "published": "2026-09-14",
+    "accessed": "2026-11-29",
+    "tool": "MiniMax H3 (Hailuo 3.0)",
+    "sampling": "The 2 worked example prompts in the guide (train scene, live-action train).",
+    "prompt_count": null,
+    "prompts": [
+      "A cinematic close shot of a woman sitting beside the window of a moving train at night. Rain runs across the glass as city lights streak through her reflection. She looks down at a folded letter, then slowly raises her eyes toward the window. The camera gently tracks to the right. Train wheels rumble underneath quiet rainfall, with sparse piano playing in the background.",
+      "Live-action cinematic footage. A young woman sits alone beside the window of a nearly empty train at night. Cool fluorescent light fills the carriage while blurred city lights pass outside."
+    ],
+    "use_case": "Dialogue and ambience-driven short clips; image/reference-to-video",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex",
+    "title": "Pika-Labs/Pika-H3-Flex",
+    "published": null,
+    "accessed": "2026-11-29",
+    "tool": "Pika H3 Flex",
+    "sampling": "The first sample prompt shown on the model card (table-tennis rally). A second sample on the card is cut off in the fetched text, so only 1 prompt is included.",
+    "prompt_count": null,
+    "prompts": [
+      "Image 1 is the exact two players, outfits, frog mask, table-tennis table and drained pool: keep them exactly as in Image 1.\nA fast table-tennis rally, shot with exactly these camera moves:\n00:00–00:03 — top-down from directly overhead, as in Image 1, as the rally begins and the ball flicks back and forth.\n00:03–00:06 — a smooth crane straight down from overhead to table height, ending right beside the net as the ball zips across.\n00:06–00:09 — fast whip pans left and right following the ball across the net, from one player to the other.\n00:09–00:12 — a 180-degree orbit around the frog-masked player as she leaps and smashes the ball.\n00:12–00:15 — a low-angle dolly backward along the pool floor as the woman in the red tracksuit dives and misses; the frog raises both arms and does a little victory dance; the camera settles and holds.\nThe players, table and pool stay consistent and in the same place throughout. Photoreal 35mm film look, true colour, light natural grain, matching Image 1.\nSPEED IS CRITICAL: everything moves at normal real-time speed, like 24fps footage played back at 24fps - natural motion, NO slow motion.\nSound: the quick tock-tock of the ball, sneakers squeaking on concrete, the smash, a thud as she dives, echo in the empty pool, the frog's muffled cheer. Music: a funky, upbeat drum-and-bass groove."
+    ],
+    "use_case": "Multi-shot sports scene with timestamped camera choreography",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://queststudio.io/blog/runway-gen-4-image-to-video-prompts",
+    "title": "Runway Gen-4 Image-to-Video Prompts: 15 Examples",
+    "published": "2026-07-31",
+    "accessed": "2026-11-29",
+    "tool": "Runway Gen-4",
+    "sampling": "First 3 of the 15 numbered examples (cinematic camera prompts).",
+    "prompt_count": 15,
+    "prompts": [
+      "The subject holds a calm expression and takes one quiet breath. The camera performs a very slow push-in from medium close-up to close-up. Hair and clothing move subtly in a light breeze. Preserve facial identity, eye direction, skin texture, wardrobe, and background. No head warping, lip movement, cuts, or sudden acceleration.",
+      "The subject walks forward at a natural pace while the camera tracks smoothly from left to right, maintaining distance and eye-level framing.",
+      "The subject remains still while the camera makes a slow 30-degree clockwise orbit."
+    ],
+    "use_case": "Cinematic portrait and tracking shots",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://www.8frame.co/blog/runway-gen-4-prompts-for-cinematic-shots",
+    "title": "Runway Gen-4 Prompts for Cinematic Shots: 15 Examples and the Reference-First Formula",
+    "published": "2026-09-30",
+    "accessed": "2026-11-29",
+    "tool": "Runway Gen-4",
+    "sampling": "First 3 establishing-shot examples.",
+    "prompt_count": 15,
+    "prompts": [
+      "Reference: wide daytime plate of a Mediterranean coastal town. Slow aerial descent toward the rooftops, camera rotating clockwise as it drops. Magic-hour light, long shadows from chimneys, orange-pink horizon. Anamorphic scope, deep focus. Slow, deliberate speed. Ambient wind gaining faint street noise.",
+      "Reference: rocky promontory with a lighthouse. Slow dolly in from extreme wide to wide, lighthouse centered throughout, waves breaking below. Soft fog reducing distant contrast, warm amber beacon against blue-hour sky. Scope ratio, no subjects. Wind and distant surf.",
+      "Reference: a grand library reading room, empty. Camera pans slowly left to right across the room from a fixed position, revealing tall shelves and shafts of dust-lit window light. Cool ambient shadow, warm directional sun beams. Deep focus, symmetrical framing. Quiet room tone with faint page rustle."
+    ],
+    "use_case": "Establishing shots; reference-image-first prompting",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://www.pika-labs.org/prompt/index.html",
+    "title": "Pika AI Prompt Guide – Write Better Prompts for AI Video",
+    "published": null,
+    "accessed": "2026-11-29",
+    "tool": "Pika",
+    "sampling": "First 3 text-to-video examples in the guide.",
+    "prompt_count": null,
+    "prompts": [
+      "A lone traveler walking through a rainy neon city street at night, slow push-in camera, reflections on wet asphalt, cinematic lighting, realistic, 9:16, no text on screen.",
+      "A barista pouring latte art in a cozy café, soft morning light through the window, slow side-to-side camera move, realistic, 9:16, no text on screen.",
+      "A futuristic train speeding through a neon tunnel, camera following behind, motion blur, cyberpunk style, 16:9 cinematic, no logo."
+    ],
+    "use_case": "Short social clips; text-to-video and image-to-video modes",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://www.pika-labs.org/text-to-video/index.html",
+    "title": "Pika AI Text-to-Video Guide – Create AI Videos from Prompts",
+    "published": null,
+    "accessed": "2026-11-29",
+    "tool": "Pika",
+    "sampling": "First 3 of the 15 examples.",
+    "prompt_count": 15,
+    "prompts": [
+      "A rainy neon-lit street at night, reflections on wet asphalt, slow handheld camera, cinematic, moody atmosphere.",
+      "A sleek smartwatch rotating on a black studio background, soft rim lighting, macro shot, premium commercial style.",
+      "Close-up of a butterfly landing on a flower, shallow depth of field, gentle sunlight, slow motion feel, ultra-detailed."
+    ],
+    "use_case": "Cinematic street, product, and nature macro clips",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://www.pika-labs.org/text-to-video-prompt/index.html",
+    "title": "Pika AI Text-to-Video Prompt Guide – Formulas & Examples",
+    "published": null,
+    "accessed": "2026-11-29",
+    "tool": "Pika",
+    "sampling": "The 2 worked examples (cinematic director-prompt and astronaut formula example).",
+    "prompt_count": null,
+    "prompts": [
+      "A young traveler wearing a light jacket stands at a windy cliff overlooking the ocean at sunrise. The traveler turns slowly toward the camera as waves crash below and mist drifts through the air. Wide cinematic shot, slow dolly-in toward the subject, smooth stabilized camera, shallow depth of field, 35mm film look. Warm golden-hour lighting with soft haze, realistic textures, natural color grading, smooth motion. Avoid flicker, jitter, warped faces, extra limbs, and melting backgrounds.",
+      "A lone astronaut walking slowly across a dusty red planet, distant mountains in the background, golden hour sunlight, wide shot, slow dolly forward, cinematic realism, dramatic and quiet mood, fine dust particles drifting in the air."
+    ],
+    "use_case": "Cinematic realism; repeatable prompt structure",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://yrom.com/kling-ai-prompt-guide/",
+    "title": "Kling AI Prompt Guide 2026: Formula, Examples & Tips",
+    "published": "2026-06-21",
+    "accessed": "2026-11-29",
+    "tool": "Kling",
+    "sampling": "The one complete worked example (burger product shot). The source states 'more than 20' prompts but no exact count, so prompt_count is null; a second worked example was truncated in the fetched text and is not included.",
+    "prompt_count": null,
+    "prompts": [
+      "A static shot of a burger assembling itself in mid-air in dramatic slow-motion — a grilled patty, fresh lettuce, tomato, melting cheese, and a toasted bun fly into place from different directions, against a clean studio gradient background. TV food commercial style."
+    ],
+    "use_case": "Product commercial; official 5-part formula",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://pitchdeck.manymotions.com/models/kling/prompting",
+    "title": "How to Prompt Kling AI: Best Practices and Example Prompts",
+    "published": null,
+    "accessed": "2026-11-29",
+    "tool": "Kling",
+    "sampling": "First 3 of the 10 examples.",
+    "prompt_count": 10,
+    "prompts": [
+      "Slow dolly push toward the serum bottle, then the camera gently orbits fifteen degrees right, revealing the texture of the frosted glass and the embossed logo, studio light gradually brightening, shallow depth of field keeping the label crisp.",
+      "Suction cup car mount on the passenger door of a rally car, camera locked to the body as it drifts around a gravel corner, dust plume erupting behind, suspension visibly working, background whipping past in motion blur while the car stays razor sharp.",
+      "The woman from the character image performs the dance from the reference video on a rooftop at sunset, full body in frame, city skyline behind her, warm backlight with lens flare, her dress flowing with each spin."
+    ],
+    "use_case": "Product ad; car rig shot; motion-control dance transfer",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://queststudio.io/blog/veo-3-prompt-guide-length-limits-best-templates",
+    "title": "Veo 3.1 Prompt Guide (2026): 10 Google Flow Examples",
+    "published": "2026-08-30",
+    "accessed": "2026-11-29",
+    "tool": "Veo 3.1",
+    "sampling": "The weak vs strong car prompt pair used to demonstrate the formula.",
+    "prompt_count": 10,
+    "prompts": [
+      "Create a cool car video at night",
+      "A low-angle tracking shot of a glossy black sports car speeding through a rain-soaked Tokyo street at night, neon reflections flickering across the bodywork, cinematic contrast, shallow depth of field, light tire spray, subtle handheld energy, realistic engine revs and wet street ambience"
+    ],
+    "use_case": "Cinematic car shot; weak-vs-strong formula demo",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://editlogic.io/how-to-use-google-veo-3-ai-video/",
+    "title": "How to Use Google Veo 3.1 to Make AI Videos (Flow + Gemini, 2026)",
+    "published": "2026-11-18",
+    "accessed": "2026-11-29",
+    "tool": "Veo 3.1",
+    "sampling": "All 3 copy-paste prompts in the formula section, each with its audio lines as printed.",
+    "prompt_count": null,
+    "prompts": [
+      "Slow push-in, tight close-up. A matte black water bottle on a pale wooden table. A hand lifts the bottle; condensation beads roll down its side. Bright morning kitchen, crisp commercial style.\nAudio: SFX: faint clink as the bottle lifts. Ambient noise: quiet kitchen, distant birdsong. No music.",
+      "Medium shot, eye level, static tripod. A woman in her thirties in a light sweater sits at a kitchen table, looks at the camera, and says, “I stopped buying followers the day this happened.” Sunny kitchen, documentary feel.\nAudio: The woman says, “I stopped buying followers the day this happened.” Ambient noise: soft room tone. No music.",
+      "Wide aerial shot, slow drift forward. A fishing boat crosses a calm bay at dawn, its wake spreading behind it. Harbour town on the far shore, mist over the water. Golden-hour light, cinematic style.\nAudio: SFX: low engine hum, water against the hull. Ambient noise: gulls in the distance. No music."
+    ],
+    "use_case": "Product ad; talking-head short; travel B-roll",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://saascrmreview.com/google-flow-prompt/",
+    "title": "50 Google Flow Prompts for Veo 3.1 & Flow Agent (2026)",
+    "published": "2026-11-07",
+    "accessed": "2026-11-29",
+    "tool": "Veo 3.1 / Flow",
+    "sampling": "First 3 of the 50 prompts.",
+    "prompt_count": 50,
+    "prompts": [
+      "A rain-darkened coastal town just before sunrise. Wide establishing shot from above the harbor, then a slow descending crane move toward one small fishing boat leaving the pier. Sodium streetlights fade as cool blue dawn grows across the clouds. Wet roofs reflect the light. Natural harbor ambience, distant gulls, low engine rumble, no dialogue.",
+      "A ceramic artist works alone beside a large studio window. Start behind the artist's shoulder, then perform one slow semicircular dolly move to reveal the spinning clay vessel and the artist's concentrated expression. Soft north-facing daylight, earthy tones, tactile clay detail, wheel motor hum and wet clay sounds.",
+      "A matte-black wireless earbud case rests on dark stone with a thin layer of mist. Begin on an extreme macro detail of the hinge, then pull back into a centered hero shot as the lid opens smoothly. Controlled rim lighting, crisp reflections, premium minimalist advertising style, quiet mechanical click and soft atmospheric sound, no visible brand logo."
+    ],
+    "use_case": "Cinematic establishing shot; craft process; product hero shot",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://www.nereo.io/blog/google-flow-prompts",
+    "title": "Google Flow Prompts: 30 Veo 3.1 Prompts to Try (2026)",
+    "published": "2026-10-19",
+    "accessed": "2026-11-29",
+    "tool": "Veo 3.1",
+    "sampling": "First 3 cinematic-shot prompts of the 30.",
+    "prompt_count": 30,
+    "prompts": [
+      "A detective in a long grey coat walks under a flickering streetlight on a rain-soaked street at night, slow tracking shot from behind, neon signs reflecting in puddles, film grain, sound of rain, footsteps and a distant siren.",
+      "A lone rider on a black horse crests a sand dune at sunrise, wide shot, camera slowly cranes up to reveal an endless desert, golden backlight and long shadows, wind whistling and sand hissing.",
+      "Close-up of a young woman leaning her head on a train window, countryside blurring past outside, soft afternoon light flickering across her face, handheld feel, quiet train rumble and rhythmic clacking."
+    ],
+    "use_case": "Cinematic shots; dialogue-free scenes with sound design",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://www.promptzone.com/84a1d24248c8ff50a/how-to-write-effective-ai-image-to-video-prompts-a-guide-for-minimax-runway-and-luma-4gpa",
+    "title": "How to Write Effective AI Image-to-Video Prompts: A Guide for Minimax, Runway, and Luma",
+    "published": "2026-10-09",
+    "accessed": "2026-11-29",
+    "tool": "MiniMax / Runway / Hailuo / Luma",
+    "sampling": "All 4 tool example prompts (Minimax, Runway, Hailuo, Luma).",
+    "prompt_count": null,
+    "prompts": [
+      "A woman walks confidently down a busy city street, holding a coffee cup. The camera tracks her from a side angle, capturing the soft glow of city lights in the background. The street bustles with pedestrians in soft focus, adding life to the scene.",
+      "A craftsman working on a piece of wood in a dim workshop. The camera zooms in on his hands and tools, capturing wood shavings and focused lighting.",
+      "A convertible cruises down an empty road at sunset. The camera tracks smoothly behind the car, framing the expansive horizon and glowing sky ahead.",
+      "An arc shot around an old wizard casting a spell, glowing energy swirling around them as the camera moves in a circular path."
+    ],
+    "use_case": "Image-to-video across four tools; camera movement focus",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://pixeldojo.ai/guides/hailuo-02-prompting-guide",
+    "title": "Hailuo 2.3 Prompting Guide",
+    "published": "2026-11-28",
+    "accessed": "2026-11-29",
+    "tool": "Hailuo 2.3 (MiniMax)",
+    "sampling": "First 3 example-video prompts.",
+    "prompt_count": null,
+    "prompts": [
+      "Wide cinematic shot of a lone fishing boat drifting across a glassy lake at golden hour, mist clinging to distant pine-covered shores, the camera does a very slow forward dolly, warm amber color grade, quiet atmospheric mood",
+      "Medium shot of a parkour runner sprinting toward a rooftop edge, jacket flapping in the wind, the runner leaps the gap between buildings in mid-frame, lands in a roll and keeps running offscreen, dynamic handheld camera, city lights blurred behind",
+      "Studio product shot of a matte-black ceramic coffee mug on a polished walnut surface, steam curling upward, the camera does a slow 90-degree rotational pan around the mug, soft top-down rim lighting against a dark gradient backdrop, advertising quality"
+    ],
+    "use_case": "Cinematic wide; character action beat; product reveal",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://cineocean.com/2025/06/mastering-prompt-writing-for-ai-video-generation-flow-voyage-moviecore/",
+    "title": "Mastering Prompt Writing for AI Video Generation (MiniMax Hailuo 02, Luma Dream Machine Ray2, Google Veo 3)",
+    "published": "2025-06-28",
+    "accessed": "2026-11-29",
+    "tool": "MiniMax Hailuo 02 / Luma Ray2 / Veo 3",
+    "sampling": "First 5 of the 6 example prompts in the article.",
+    "prompt_count": null,
+    "prompts": [
+      "Woman sits quietly in the cockpit of a sleek spaceship, gazing out through a large panoramic window. Outside, a swirling black hole distorts the starscape in breathtaking motion. Reflections of distant galaxies ripple across the glass and her helmet. Interior lights pulse softly in cool tones, casting gentle shadows on her focused face. The camera slowly pushes in from behind, capturing the vastness beyond. Mood: contemplative, awe-struck. Lighting: cold, cosmic. Style: Interstellar, emotionally cinematic.",
+      "A knight riding a horse across a grassy field under golden light. Maintain consistent armor and horse color. Slight wind movement in cape and grass.",
+      "An intense action scene unfolds as a SWAT team advances toward the camera in perfect formation. The camera moves backward, seamlessly passing through large, sliding metal doors, revealing a sprawling terrorist laboratory. Inside, towering missiles stand ready for deployment, speedboats glisten under harsh fluorescent lights, and rows of luxury cars hint at the vast resources of this operation. The air is thick with tension as the team scans the room, preparing for the inevitable showdown.",
+      "A rainy alleyway, dim neon lights, a woman in a red coat walking on the street. Moody to hopeful tone.",
+      "A smooth drone-style camera shot glides through a dense, ancient forest at golden hour. Light shafts pierce the canopy as the camera weaves between trees and circles around Artemis, the goddess of the hunt, standing poised with a bow in hand and a quiver on her back. Her dark hair is windswept, and she wears a rugged leather tunic. A wild deer grazes beside her, unafraid. The camera lands in front of her for a brief close-up as she whispers with fierce calm: “Silence is the hunt.” The forest is alive with quiet birdsong and a subtle mystical hum. No subtitles. Style: Mythical, cinematic realism Camera: Flying drone motion → circling → ends with close-up Composition: Starts wide, ends on Artemis’s face Ambience: Magical twilight forest, glowing light rays Audio: Ambient forest sounds, light mystical tones, Artemis’s voice"
+    ],
+    "use_case": "Motion/animation, character consistency, narrative control, cinematic audio",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://mstudio.ai/blog/ai-filmmaking/how-to-prompt-ai-video-models",
+    "title": "How to Prompt AI Video Models: Kling, Veo, Runway, Wan, Seedance",
+    "published": "2026-10-14",
+    "accessed": "2026-11-29",
+    "tool": "Kling / Veo / Runway / Wan / Seedance",
+    "sampling": "The single Runway worked example quoted in the article.",
+    "prompt_count": null,
+    "prompts": [
+      "Slow dolly-in shot of a woman in a red coat walking through a rain-soaked night market at night. Neon signs reflect off the wet pavement."
+    ],
+    "use_case": "Cross-vendor comparison; Runway positive-phrasing example",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://www.geniea.com/prompts/guide-runway-beginners",
+    "title": "Beginner Guide to Runway Gen-4: Complete Tutorial (2026)",
+    "published": "2026-03-23",
+    "accessed": "2026-11-29",
+    "tool": "Runway Gen-4",
+    "sampling": "All 4 step-by-step copy-ready prompts.",
+    "prompt_count": null,
+    "prompts": [
+      "Handheld footage of a golden retriever running through a sunlit meadow with grass swaying in the breeze, natural daylight, warm tones. 5-second focused clip.",
+      "Cinematic footage of a street musician playing acoustic guitar on a cobblestone sidewalk with pedestrians passing in soft focus, slow dolly forward toward the musician, golden hour side lighting, desaturated earth tones. 5-second focused clip.",
+      "Film noir footage of a detective walking under neon signs on a rain-soaked city street with reflections rippling on wet asphalt, slow tracking shot from the side, high-contrast chiaroscuro lighting with red and blue neon spill, heavy grain and crushed blacks. 5-second focused clip.",
+      "Wes Anderson symmetrical footage of a pastry chef carefully placing a macaron on a tiered display inside a pastel-colored bakery with flour particles drifting through a beam of window light, slow push-in on a 50mm lens, soft diffused key light from frame left, muted pink and mint color palette with slight vignette. 5-second focused clip."
+    ],
+    "use_case": "Beginner tutorial; subject, camera, style, atmosphere progression",
+    "views": null,
+    "engagement": null
+  },
+  {
+    "url": "https://promtable.com/use-cases/runway-camera-movement-prompts",
+    "title": "Runway Camera Movement Prompts",
+    "published": null,
+    "accessed": "2026-11-29",
+    "tool": "Runway Gen-4",
+    "sampling": "The single text-to-video example prompt in the article's examples section.",
+    "prompt_count": null,
+    "prompts": [
+      "Static wide shot of an empty bus shelter at night as a woman in a yellow raincoat runs in from the right, shakes out her umbrella and sits on the bench."
+    ],
+    "use_case": "Text-to-video; camera-first framing",
+    "views": null,
+    "engagement": null
+  }
+]
